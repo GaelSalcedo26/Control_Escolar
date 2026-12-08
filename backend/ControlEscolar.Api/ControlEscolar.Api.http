@@ -1,6 +1,0 @@
-@ControlEscolar.Api_HostAddress = http://localhost:5157
-
-GET {{ControlEscolar.Api_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
